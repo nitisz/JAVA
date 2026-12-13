@@ -23,6 +23,9 @@
        |                                  |
    Pure What ?                     Partial What ? & How
    (Pure Abstraction)                                  
+- responsibilty                    - families of similar object
+- capability
+- role
 
 
 
