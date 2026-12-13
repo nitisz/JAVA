@@ -19,7 +19,10 @@
 
             
 
-
+3. Interafce            vs         Abstract Class
+       |                                  |
+   Pure What ?                     Partial What ? & How
+   (Pure Abstraction)                                  
 
 
 
