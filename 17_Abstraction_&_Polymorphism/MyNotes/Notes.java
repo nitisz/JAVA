@@ -1,6 +1,6 @@
 /*
 
-                            ABSTRACTION
+ABSTRACTION
 
 1. Abstraction - The process of focusing on what something does, while ignoring how it does that.
 
@@ -41,7 +41,7 @@ hiding                      2. Data Security - Access modifiers
 
 
 
-                            POLYMORPHISM
+POLYMORPHISM
 
 1. Polymorphism - same object behaves/response differently on same command if one parameter is changed.
     
@@ -54,23 +54,6 @@ hiding                      2. Data Security - Access modifiers
 
 
 2. Keywords (Static, Final, Private)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
