@@ -110,15 +110,37 @@
 6. Caching inside Integer class - in code3
 
 
+7. POJO Classes
+    |
+    Plain Old Java Object - Hardcore buisness logic na likha ho.
+    - getter/setter
+    - constructor
+    - variable
+    - builder
+    - thoda bahut buisness logic
+
+    class Sample {
+        int x;
+        String y;
+        Sample(int x, String y){
+
+        }
+        int getx() {
+            return x;
+        }
+        void setx() {
+
+        }
+    }
 
 
-
-
-
-
-
-
-
+                   P O J O
+                 /         \
+     Anemic model           Rich domaim model
+     -getter/setter         - buisness logic
+     -constructor
+     -fields
 
 
  */
+
