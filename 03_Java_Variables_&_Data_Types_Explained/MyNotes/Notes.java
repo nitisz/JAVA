@@ -1,0 +1,77 @@
+/*
+
+1. Variables in Java
+
+    Hum program karte hai kuch krne ke liye. Jaise kuch calculations perform krna chahte hai.
+    Suppose, hum ek calculator banana chahte hai jo do numbers ko add kare.
+
+    ..... + ..... = output  -> yaha par humne do number input lena pdega aur oose memory me store kawane pdega
+
+    Jab hum kisi chij ko memory me store krwate hai, oos case me memory ki location ko ek variable kahte hai.
+
+            2  +  3  =  5;
+            |     |
+            x     y  -> consider x and y as a container in which we store 2 and 3 respectively.
+
+    But in programming we don't use the name of variable like x and y. We always give a descriptive name.
+    Like,
+            firstNum --> 2
+            secondNum --> 3
+
+            firstNum = 4;
+                |
+            Identifier -> we call it identifier
+
+
+2. Black box model of learning]
+
+    Jab bhi hum ek programming language samjhte hai, for abhi ke liye java. To oosme bahot saare sytax
+    starting me ho skta hai samajh na aaye ki wo kyu likha hai, kyuki hume uske ander jana pdega aur samjhna
+    pdega ki wo kyu use hoti, par abhi wo samajh nhi aayega.
+    Programming langauge ko samjhna kabhi bhi linear nhi hota, kuch chije Black box ki tarah maan ki chalni
+    padti hai.
+    Black box mtlb mai kuch input deta aur kuch output milta hai, mujhe nhi ander kaam kaise hota.
+
+    To abhi ke liye hum jab java samjhenge to usme kuch kuch aisa code likha hoga jo hume samjh nhi aaeyga,
+    to oose ignore krna hai, aur jo part hume samjhna hai uspr focus krna hai.
+
+    public class Code {
+        public static void main(String[] args) {
+
+            // abhi yaha bich me jo likha hoga sirf uspr focus krna hai.
+
+        }
+    }
+
+
+3. Data Types in Java
+
+    Data kis tarah ka hai.
+    Hum variable mein kis tarah ka data store krna, jaise integer hai, float hai...wo hume java ko pahle hi
+    batana pdta hai.
+
+            ...... firstNum = 10;
+               |
+            Datatypes
+
+                                            Datatypes
+                                           /         \
+                                  Primitive            Non-Primitive -> we will study this later.
+                                  -Integer
+                                    (byte, short, int, long)
+                                  -Real numbers
+                                    (float, double)
+                                  -Character
+                                    (char)
+                                  -Boolean
+                                    (boolean)
+
+
+    1. INTEGER
+
+            .................firstNum = 10;
+           /    |      |     \
+       byte   short   int    long
+
+
+ */
