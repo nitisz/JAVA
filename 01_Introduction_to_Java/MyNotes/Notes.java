@@ -10,6 +10,7 @@
                   then why JAVA ?
 
 
+
 2. Why Java ?
 
     C / C++ -> portability ki problem
@@ -28,8 +29,10 @@
            ARM           MAC    -> P2 - 11011010
 
     Har ek platform ke liye binary code alg alg hoga. but kyu ?
-    1. pahla to ye ki dono platform ke operating system alg alg hoga jisse dono ke binary code alg honge bcoz operating system different honge to unke system library ke code alg alg honge
-    2. dusra ye ki dono ke processor alg alg hone se unke binary code different honge bcoz processor ke ander transistors hote hai aur dono ke transistors ke structure different honge to unke binaries hardware level pr alg honge
+    1. pahla to ye ki dono platform ke operating system alg alg hoga jisse dono ke binary code alg honge bcoz
+       operating system different honge to unke system library ke code alg alg honge
+    2. dusra ye ki dono ke processor alg alg hone se unke binary code different honge bcoz processor ke ander
+       transistors hote hai aur dono ke transistors ke structure different honge to unke binaries hardware level pr alg honge
 
 
     ISA on Platform:
@@ -37,8 +40,9 @@
     Program   ISA     Processor
                |
            Instruction
-              Set          ---> This tells ki ADD kaise krna hai, LOAD kaise krna hai, STORE kaise krna hai. This is just like a grammar of any processor.
-           Architecture
+              Set          ---> This tells ki ADD kaise krna hai, LOAD kaise krna hai, STORE kaise krna hai.
+          Architecture          This is just like a grammar of any processor.
+
 
     kyuki dono platform ke transistors alg alg hai to unke ISA bhi alg alg honge.
 
@@ -74,9 +78,6 @@
 
     - Simple
     - Secure
-
-
-
 
 
  */
