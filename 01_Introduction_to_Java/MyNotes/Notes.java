@@ -32,7 +32,8 @@
     1. pahla to ye ki dono platform ke operating system alg alg hoga jisse dono ke binary code alg honge bcoz
        operating system different honge to unke system library ke code alg alg honge
     2. dusra ye ki dono ke processor alg alg hone se unke binary code different honge bcoz processor ke ander
-       transistors hote hai aur dono ke transistors ke structure different honge to unke binaries hardware level pr alg honge
+       transistors hote hai aur dono ke transistors ke structure different honge to unke binaries hardware level
+       pr alg honge
 
 
     ISA on Platform:
@@ -60,9 +61,9 @@
 
 
 
-5. Bytecode & JVM                                   JVM 01101010...        JVM - Java Virtual Machine
+5. Bytecode & JVM                                   JVM 01101010...   JVM - Java Virtual Machine
                                                   P1
-                                                 /                         JVM har ek machine ke liye specific hota hai.
+                                                 /                    JVM har ek machine ke liye specific hota hai.
         Source Code ----> Compiler -----> Bytecode
             |                             |      \
         Hello.java                 Hello.class    P2

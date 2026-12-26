@@ -9,7 +9,8 @@
 
     but ek class ke ander dusri class banane ka logic kya hai ?
     1. Logic Grouping
-       - aisa ho skta hai ki ek class logically ek class ke ander hi aani chahiye, to usko bahar banane ka koi sense nhi hota.
+       - aisa ho skta hai ki ek class logically ek class ke ander hi aani chahiye, to usko bahar
+         banane ka koi sense nhi hota.
     2. Better access to outer class
        - inner class outer class ke private member ko bhi access kr skti hai.
 
@@ -24,9 +25,6 @@
 
 
 3. Inner Class - Koi bhi class jo ek outer class ke ander ho.
-
-
-
 
 
  */
