@@ -131,5 +131,27 @@
      true       false             boolean
 
 
+4. Declaration & Definition
+
+        int x = 5; -> declaring and defining at the same time.
+
+        int x; -> declaration
+        x = 4; -> definition
+
+
+5. Keywords
+    - Keyword Java ka ek reserved word hota hai jiska meaning pehle se Java compiler ko pata hota hai.
+
+    -Java keywords:
+     abstract, assert, boolean, break, byte, case, catch, char, class, const, continue, default, do,
+     double, else, enum, extends, final, finally, float, for, goto, if, implements, import, instanceof,
+     int, interface, long, native, new, package, private, protected, public, return, short, static,
+     strictfp, super, switch, synchronized, this, throw, throws, transient, try, void, volatile,
+     while, _, exports, module, open, opens, provides, requires, to, transitive, uses, with, var, yield,
+     record, sealed, permits, non-sealed, when
+
+    -Reserverd literals: not keywords
+     true, false, null
+
  */
 
