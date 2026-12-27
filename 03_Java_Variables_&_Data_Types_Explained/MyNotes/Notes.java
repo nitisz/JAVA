@@ -89,5 +89,33 @@
           long	    8 bytes	        -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807
 
 
+        - Every number is signed in java.
+
+
+    2. REAL NUMBER
+               |
+            Floating point number          ->    ........num = 5.23;
+                /           \                       |
+             float         double              float or double
+
+     * Range:
+
+        Datatype	 Size	           Range
+         float	    4 bytes	       ±1.4 × 10⁻⁴⁵ to ±3.4028235 × 10³⁸
+         double	    8 bytes	       ±4.9 × 10⁻³²⁴ to ±1.7976931348623157 × 10³⁰⁸
+
+
+    3. CHARACTER
+            |
+           char -> unicode
+
+           --> ASCII = a - z
+                       A - Z
+                       0 - 9
+                       : ; ' ! ...
+
+        ..... alphabet = 'a'; -> value in single quote
+          |
+         char
  */
 
