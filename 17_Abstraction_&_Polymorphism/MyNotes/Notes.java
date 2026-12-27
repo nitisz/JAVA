@@ -9,7 +9,6 @@ ABSTRACTION
                    can still use it.
 
 
-
 2. Types of Abstraction 
     
     1. Low level Abstraction - Hiding Implementation Details
@@ -17,7 +16,6 @@ ABSTRACTION
     2. High level Abstraction - Seprate WHAT from HOW 
          /              \
     Abstract Class     Interface
-
 
 
 3. Interafce            vs         Abstract Class
@@ -29,12 +27,10 @@ ABSTRACTION
 - role
 
 
-
 4. Abstraction    vs     Encapsulation
         |                         |
 date/implementing           1. Togetherness
 hiding                      2. Data Security - Access modifiers
-
 
 
 
@@ -50,9 +46,7 @@ POLYMORPHISM
                              kro through making object
 
 
-
 2. Keywords (Static, Final, Private)
-
 
 
 */
