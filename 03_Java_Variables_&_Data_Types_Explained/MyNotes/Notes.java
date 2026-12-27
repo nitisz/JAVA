@@ -72,6 +72,14 @@
             .................firstNum = 10;
            /    |      |     \
        byte   short   int    long
+       ------------------------->
+
+
+    Ab ye 4 alg alg datatype kyu ?
+    - bcoz en sab ki range alg alg hai, range ka mtlb hum kitna bada number store karna chahte hai.
+
+    * Representing Binaries - Learn
 
 
  */
+
