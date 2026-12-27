@@ -18,7 +18,7 @@
             firstNum --> 2
             secondNum --> 3
 
-            firstNum = 4;
+            firstNum = 4; -> value stored in the variable in known as Literal.
                 |
             Identifier -> we call it identifier
 
@@ -117,5 +117,19 @@
         ..... alphabet = 'a'; -> value in single quote
           |
          char
+
+        'a' ---> 65
+
+        Java ---> unicodes (every character in the world has a unicode)
+        char -> 16 byte
+
+
+    4. BOOLEAN
+          |
+         boolean                ........ b = false;
+         /     \                    |
+     true       false             boolean
+
+
  */
 
