@@ -9,12 +9,11 @@
           hone par JVM confuse hoga, ki main() kis class me hai.
           That is why java me sirf ek public class ek file me hoti hai.
 
-   Why name of that public class should be same as filename ?
+    Why name of that public class should be same as filename ?
     Ans - wo esliye ki taaki JVM ke liye ke liye simple rhe class ko load krna. Agr file ka name same
           class ka name hoga to JVM classname.java krne simple class load kr skta hai.
 
     JVM --> Demo.java --> Demo.main()
-
 
 
 2. Wrapper classes
@@ -97,7 +96,6 @@
       1. Assignments statement me
       2. Method calls me
       3. Arithmetic operations me
-
 
 
 4. NullPointerException
