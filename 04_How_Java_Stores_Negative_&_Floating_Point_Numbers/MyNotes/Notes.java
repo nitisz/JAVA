@@ -203,6 +203,42 @@
          ->  0.69999998807907100000 close to 0.7
 
 
+9. Bias
+
+        Why bias = 127 ?
+
+                _|________|_______________________  -> 32 bits
+           (1bit)  (8bits)        (23bits)
+             |        |              |
+            sign  exponent        mantisaa
+            bit
+
+        32 bits - IEEE : Ye jo 32 bit format hai flaoting number ko store krne ka,
+                         ye hai IEEE standard ke hisab se.
+
+                         Ab IEEE ye kahta hai, agar hume negative number store karna hai,
+                         jaise 0.7 ki case me exp = 2^-1 aa gya tha, to ye kahta ki agr
+                         koi bhi number -ve aa jaye to mai oose store oose nhi krna chahta,
+                         hume oose +ve banana hoga, to esliye hume oosme +127 ka bias add
+                         krna hoga taaki wo number +ve ban jaye
+
+                         But why 127 ?
+                         exp = 8 bits : (2^8 - 1) -> ( 0 - 255 tak esme store kr skta hu)
+                                                         |
+                                                     To mai ye chahta hu ki mai eska
+                                                     centre le lu jo ki hai 127, aur esko
+                                                     as a bias use karu.
+
+
+10. Expressing double in memory
+
+               _|___________|____________________________________________________  -> 64 bits
+           (1bit)  (11bits)                        (52bits)
+             |        |                               |
+            sign  exponent                         mantisaa
+            bit
+
+            Same process as float.
 
 
  */
