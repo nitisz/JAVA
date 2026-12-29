@@ -96,4 +96,113 @@
                   number express kiya.
 
 
+6. How floating point numbers are stored
+
+        flaot f = 8.125f;
+
+                _|________|_______________________  -> 32 bits
+           (1bit)  (8bits)        (23bits)
+             |        |              |
+            sign  exponent        mantisaa
+            bit
+
+        float f = 8.125f;
+                 /     \
+             1000      001
+
+        Step 1. Find binary of above number
+                8.125 = 1000.001
+
+        Step 2. Make it in the form of-
+                (1.xx)*2^exp
+
+                -> 1.000001 * 2^3  (yaha par jo xx wala part hai wo mantissa hai)
+
+        Step 3. Add Bias to the exponent
+                For floar, bias = 127
+                -> 3 + 127 = 130
+                -> 10000010 (binary of 130)
+                -> exp = 10000010
+
+        Step 4. Place value in memory
+                -Kyuki 8.125 ek +ve number hai to
+                 sign bit 0 hoga.
+                -exp = 10000010
+                -mantissa = 000001
+
+
+            0  10000010  00000100000000000000000
+           /        |       |
+          sign     exp     mantissa
+          bit
+
+
+7. How java retrive the floating point number
+
+        System.out.println(f);
+
+            (-1)^sign * (1 + mantissa) * 2^exp-bias
+        ->  (-1)^0    * (1 + 2^-6)     * 2^3
+        ->  1         * (1 + 2^-6)     * 8
+        ->  1         * 1.015625       * 8   (after calculation)
+
+        ->  8.125     (after calculation)
+
+
+8. Non-exact Conversion
+
+        float f = 0.7f;
+                 /   \
+                0     10110 0110 0110...
+
+        Step 1. Find binary of above number
+                0.7 = 0.10110 0110 0110...
+
+        Step 2. Make it in the form of-
+                (1.xx)*2^exp
+
+                -> 1.0110 0110 0110... * 2^-1
+
+        Step 3. Add Bias to the exponent
+                For float, bias = 127
+                -> -1 + 127 = 126
+                -> 01111110 (binary of 126)
+                -> exp = 01111110
+
+        Step 4. Place value in memory
+                -Kyuki 0.7 ek +ve number hai to
+                 sign bit 0 hoga.
+                -exp = 1111110
+                -mantissa = 000001
+
+            0  01111110  0110 0110 0110 0110 0110 011
+           /        |        |
+          sign     exp     mantissa
+          bit
+
+        Retrive:
+        System.out.println(f);
+
+              (-1)^sign * (1 + mantissa) * 2^exp-bias
+         ->   (-1)^0    * (1 + ________) * 2^126-127
+         ->   1         * (1 + ________) * 1/2
+         ->   1         * (1 + 1/2^2 +   * 1/2
+                             1/2^3 +
+                             1/2^6 +
+                             1/2^7 +
+                             1/2^10 +
+                             1/2^11 +
+                             1/2^14 +
+                             1/2^15 +
+                             1/2^18 +
+                             1/2^19 +
+                             1/2^22 +
+                             1/2^23 )
+
+         ->  1.39999997615814208984375/2
+         ->  0.69999998807907100000 close to 0.7
+
+
+
+
  */
