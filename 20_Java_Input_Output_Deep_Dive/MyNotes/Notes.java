@@ -17,10 +17,10 @@
         System.out.println("Hello");
 
 
-3. Understanding System.out.println()
+4. Understanding System.out.println()
 
 
-4. System class
+5. System class
             |
         java.lang
 
@@ -31,12 +31,51 @@
                 printf()  -> formated o/p
 
 
-5. System.err.println()
+6. System.err.println()
 
 
-6. How to take user input
+7. How to take user input
 
 
+8. Streams - flow of data
+
+        InputStream -> data flow INTO program.
+        OutputStream -> data flow OUT of program.
+             |
+        ye dono hai java ki classes - abstract classes
+
+
+9. InputStream & OutputStream Hierarchy
+
+
+10. Taking user input by System.in.read()
+
+
+11. Reader class
+
+
+12. BufferedReader class
+
+        - read chuck of character from OS buffer.
+        - store it in memory.
+        - give them to program when required.
+
+
+13. InputStreamReader
+
+        byte Stream --> character stream
+
+
+14. Taking user input using BufferedReader
+
+
+15. Limitations of BufferedReader
+
+
+16. Scanner class
+
+
+17. Scanner vs BufferedReader
 
 
  */
