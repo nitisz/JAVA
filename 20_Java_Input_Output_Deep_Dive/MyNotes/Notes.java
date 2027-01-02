@@ -17,5 +17,26 @@
         System.out.println("Hello");
 
 
+3. Understanding System.out.println()
+
+
+4. System class
+            |
+        java.lang
+
+        PrintStream
+                |
+                println() -> new line
+                print()   -> w/o new line
+                printf()  -> formated o/p
+
+
+5. System.err.println()
+
+
+6. How to take user input
+
+
+
 
  */
