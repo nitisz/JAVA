@@ -45,10 +45,16 @@
 
 4. String declaration
 
-        1. Using Literal
-        2. Using new operator
+        1. Using Literal - String s1 = "Hello";
+        2. Using new operator - String s1 = new String("Hello);
 
 
 5. String Pool
+
+
+6. Golden Rule
+
+        - only compile time constants go to string pool automatically.
+        - runtime created string go to heap.
 
  */
